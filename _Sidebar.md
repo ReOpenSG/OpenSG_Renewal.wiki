@@ -2,4 +2,8 @@
 
 ## 👐 Convention
 ### - [Commit](https://github.com/ReOpenSG/OpenSG_Renewal/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6-Commit-Convention)
-### - Coding
+### - [Coding](https://github.com/ReOpenSG/OpenSG_Renewal/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6-Coding-Convention#-convention)
+
+## 📝 Meeting Minutes
+
+## 📑 Reference
