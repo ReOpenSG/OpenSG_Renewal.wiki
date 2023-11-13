@@ -13,6 +13,6 @@ OPENSG 홈페이지 리뉴얼 프로젝트 wiki입니다.
 |Frontend | Frontend | Frontend | Frontend|
 |:----:|:----:|:----:|:----:|
 |[김다연](https://github.com/dani-day)|[노치현](https://github.com/JuniorTunarr)|[유동균](https://github.com/ryudg)|[이은빈](https://github.com/ingbinsee)|
-|<img src="https://avatars.githubusercontent.com/u/134567470?v=4" width="200">|<img src="https://github.com/FRONTENDSCHOOL6/react-project-7/assets/101504272/1a2ff567-f683-4133-86dc-8dc553679cbd" width="200">|<img src=" https://avatars.githubusercontent.com/u/103430498?v=4" width="200">|<img src="https://avatars.githubusercontent.com/u/140426866?v=4" width="200">|
+|<img src="https://avatars.githubusercontent.com/u/134567470?v=4" >|<img src="https://github.com/FRONTENDSCHOOL6/react-project-7/assets/101504272/1a2ff567-f683-4133-86dc-8dc553679cbd" >|<img src=" https://avatars.githubusercontent.com/u/103430498?v=4">|<img src="https://avatars.githubusercontent.com/u/140426866?v=4">|
 
 
