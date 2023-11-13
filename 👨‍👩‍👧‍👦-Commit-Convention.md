@@ -1,4 +1,4 @@
-> 참고: [Udacity Git Commit Message Style Guide](https://udacity.github.io/git-styleguide/)
+> 참고: [Udacity Git Commit Message Style Guide](https://udacity.github.io/git-styleguide/), [Conventional Commits Org](https://www.conventionalcommits.org/en/v1.0.0/)
 
 **협업을 진행할 때 누적되는 커밋을 상호간의 코드 리뷰와 이전 로그 탐색을 위해 커밋 메세지에 통일성을 부여해 가독성을 높이고자 합니다.**
 
