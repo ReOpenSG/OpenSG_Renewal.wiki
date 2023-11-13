@@ -1,5 +1,6 @@
 > 참고: <br>
 > [eslint-config-airbnb](https://github.com/airbnb/javascript/tree/master/packages/eslint-config-airbnb) <br>
+> [eslint-config-airbnb-typescript](https://github.com/iamturns/eslint-config-airbnb-typescript) 
 > [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript) <br>
 > [Airbnb JavaScript Style Guide - kr](https://github.com/parksb/javascript-style-guide)  <br>
 > [Integrating Prettier + ESLint + Airbnb Style Guide in VSCode](https://echobind.com/post/integrating-prettier-eslint-airbnb-style-guide-in-vscode) <br>
