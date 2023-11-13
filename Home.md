@@ -1,7 +1,8 @@
 OPENSG 홈페이지 리뉴얼 프로젝트 wiki입니다.
 
 ## 프로젝트
-<p>![Uploading opensg-logo1.jpg…]()</p>
+![opensg-logo1](https://github.com/ReOpenSG/OpenSG_Renewal/assets/101504272/b59f5d3e-8309-4df4-811e-5bbf600cdf83)
+
 
 
 ### 프로젝트 소개
