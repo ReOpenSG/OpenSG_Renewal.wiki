@@ -3,10 +3,10 @@
 > [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript) <br>
 > [Airbnb JavaScript Style Guide - kr](https://github.com/parksb/javascript-style-guide)  <br>
 > [Integrating Prettier + ESLint + Airbnb Style Guide in VSCode](https://echobind.com/post/integrating-prettier-eslint-airbnb-style-guide-in-vscode) <br>
-> [Typescript 공식](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)
-> [우아한형제들 TS](https://techblog.woowahan.com/9804/)
-> [Google TypeScript Style](https://yamoo9.gitbook.io/typescript/cli-env/gts)
-> [클린코드 타입스크립트 번역](https://github.com/738/clean-code-typescript)
+> [Typescript 공식](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html) <br>
+> [우아한형제들 TS](https://techblog.woowahan.com/9804/) <br>
+> [Google TypeScript Style](https://yamoo9.gitbook.io/typescript/cli-env/gts) <br>
+> [클린코드 타입스크립트 번역](https://github.com/738/clean-code-typescript) <br>
 
 # 1. 코딩 컨벤션
 **코딩 컨벤션, 가독성이 좋고 유지보수가 용이한 코드를 작성하기 위한 코딩 스타일 규약. 코딩 컨벤션을 준수하면 성능에 영향을 주거나 오류를 발생시키는 잠재적 위험 요소를 줄일 수 있다.**
