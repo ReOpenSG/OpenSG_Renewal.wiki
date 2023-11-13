@@ -1,10 +1,10 @@
 > 참고: [Udacity Git Commit Message Style Guide](https://udacity.github.io/git-styleguide/)
 
-**협업을 진행할 때 누적되는 커밋을 상호간의 코드 리뷰와 이전 로그 탐색을 위해 커밋 메세지에 통일성을 부여해 가독성을 높이자!!!**
+**협업을 진행할 때 누적되는 커밋을 상호간의 코드 리뷰와 이전 로그 탐색을 위해 커밋 메세지에 통일성을 부여해 가독성을 높이고자 합니다.**
 
 # 1. 메세지 구조
 
-- 메세지는 **제목**, **본문**, **꼬리말**로 나누고 각각 공백을 두어 구분하자!!! 
+- 메세지는 **제목**, **본문**, **꼬리말**로 나누고 각각 공백을 두어 구분한다.
 ```bash
 <type>: <subject>  // => 제목
 
@@ -23,22 +23,28 @@
 `태그: 제목` 의 형태이며 제목 앞에만 띄어쓰기가 있다.
 
 
-|태그 이름|설명|
-|------|---|
-| Feat | 새로운 기능을 추가할 경우
-| Fix | 버그를 고친 경우
-| Design | CSS 등 사용자 UI 디자인 변경
-| !BREAKING CHANGE | 커다란 API 변경의 경우
-| !HOTFIX | 급하게 치명적인 버그를 고쳐야하는 경우
-| Style | 코드 포맷 변경, 세미 콜론 누락, 코드 수정이 없는 경우
-| Refactor | 프로덕션 코드 리팩토링
-| Comment | 필요한 주석 추가 및 변경
-| Docs | 문서를 수정한 경우
-| Test | 테스트 추가, 테스트 리팩토링(프로덕션 코드 변경 X)
-| Chore | 빌드 태스트 업데이트, 패키지 매니저를 설정하는 경우(프로덕션 코드 변경 X)
-| Rename | 파일 혹은 폴더명을 수정하거나 옮기는 작업만인 경우
-| Remove | 파일을 삭제하는 작업만 수행한 경우
-| Init | 프로젝트 초기 생성
+| 키워드 | 설명 |
+|---|---|
+| Init | 초기 생성 |
+| Feat | 새로운 기능 |
+| Fix | 버그 수정 |
+| Design | CSS 등 사용자 UI 디자인 변경 |
+| HOTFIX! | 급한 버그 수정(주로 출시버전, D-0 라벨표기) |
+| Refactor | 코드 리팩토링 |
+| Comment | 필요한 주석 추가 및 변경 |
+| Style | 코드 형식, 세미콜론 추가(비즈니스 로직X) |
+| Docs | 문서 추가, 수정, 삭제(주로 README) |
+| Test | 테스트 코드 추가, 수정, 삭제(비즈니스 로직X) |
+| Chore | 기타 (빌드 스크립트 수정, 패키지 매니저 변경, assets 변경 등) |
+| Rename | 파일 혹은 폴더명 수정 또는 이동 작업 |
+| Add | 파일을 추가하는 작업만 수행한 경우 |
+| Remove | 파일을 삭제하는 작업만 수행한 경우 |
+| Deprecated | 더 이상 사용되지 않는 코드나 기능을 제거 |
+| Security | 보안 관련 코드 추가 및 수정 |
+| Merge | 팀원들과 동기화 / 충돌 코드 병합 |
+| Deploy | 배포 관련 |
+| BREAKING CHANGE | 커다란 API 변경 (ex: API의 arguments, return 값의 변경, DB 테이블 변경 / 본문에 표시) |
+
 
 
 # 3. 태그 작성 방법
@@ -51,13 +57,12 @@
 Feat: 새로운 기능을 추가할 경우
 Fix: 버그를 고친 경우
 Design: CSS 등 사용자 UI 디자인 변경
-!BREAKING CHANGE: 커다란 API 변경의 경우 (ex API의 arguments, return 값의 변경, DB 테이블 변경, 급하게 치명적인 버그를 고쳐야 하는 경우)
 ```
 - 추가적인 문맥 정보를 제공하기 위한 목적으로 괄호 안에 적을 수도 있다.
-  ```bash
+```bash
   "Feat(navigation): "
   "Fix(database): "
-  ```
+```
 
 ## 3.2. 개선
 
@@ -73,31 +78,38 @@ Style의 경우 오타 수정, 탭 사이즈 변경, 변수명 변경 등에 해
 
 ## 3.3. 그 외
 
-- Docs, Test, Chore, Rename, Remove 태그가 그 외 태그의 종류다.
+- Docs, Test, Chore, Rename, Add, Remove, BREAKING CHANGE 태그가 그 외 태그의 종류다.
 
 ```bash
 Docs: 문서를 수정한 경우
 Test: 테스트 추가, 테스트 리팩토링 (프로덕션 코드 변경 없음)
 Chore: 빌드 태스크 업데이트, 패키지 매니저 설정할 경우 (프로덕션 코드 변경 없음)
 Rename: 파일 혹은 폴더명을 수정하는 경우
+Add: 파일을 추가하는 작업만 경우
 Remove: 사용하지 않는 파일 혹은 폴더를 삭제하는 경우
-```
+BREAKING CHANGE: 커다란 API 변경의 경우(ex: API의 arguments, return 값의 변경, DB 테이블 변경)
 
 Docs의 경우 README.md 수정 등에 해당하고, Test는 test 폴더 내부의 변경이 일어난 경우에만 해당한다.
-
 Chore의 경우 package.json의 변경이나 dotenv의 요소 변경 등, 모듈의 변경에 해당된다. 
+
+BREAKING CHANGE의 경우 BREAKING CHANGE을 포함한 태그는 !로 구분하며, BREAKING CHANGE의 내용은 본문에 적도록 하며, 다음과 같은 예시로 적는다.
+```bash
+Chore!: drop Node 6 from testing matrix
+
+BREAKING CHANGE: dropping Node 6 which hits end of life in April
+```
 
 # 4. 제목 작성법
 제목은 코드 변경 사항에 대한 짧은 요약을 나타낸다.
 
-**제목은 아래의 규칙을 지키자!!!**
+**제목은 아래의 규칙을 지켜야 한다.**
 
 1. 제목의 처음은 동사 원형으로 시작한다.
 2. 총 글자 수는 50자 이내로 작성한다.
 3. 마지막에 특수문자는 삽입하지 않는다. 
     - 마침표(.), 느낌표(!), 물음표(?)
 4. 제목은 개조식 구문으로 작성한다.
-    - 세렝게티에는 다수의 멋쟁이 사자가 서식하고 있습니다. // => 세렝게티: 다수의 멋쟁이 사자 서식
+    - 세렝게티에는 다수의 멋쟁이 사자가 서식하고 있습니다. // => [🦁] 세렝게티: 다수의 멋쟁이 사자 서식
 5. 첫 글자는 대문자로 작성한다.
 6. "Fix", "Add", "Change"의 명령어로 시작한다.
 
@@ -135,7 +147,7 @@ Related to: #215, #270
 ```
 2. 
 ```bash
-Feat: Add login function
+HOTFIX!: Add login function
 
 Implemented login function using OAuth2
 
