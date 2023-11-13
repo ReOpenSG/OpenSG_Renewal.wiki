@@ -3,7 +3,7 @@
 > [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript) <br>
 > [Airbnb JavaScript Style Guide - kr](https://github.com/parksb/javascript-style-guide)  <br>
 > [Integrating Prettier + ESLint + Airbnb Style Guide in VSCode](https://echobind.com/post/integrating-prettier-eslint-airbnb-style-guide-in-vscode)
-
+> [Typescript 공식](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)
 
 
 # 1. 코딩 컨벤션
@@ -107,7 +107,7 @@ npm 5+를 사용한다면 다음 명령어를 통해 모든 패키지를 설치�
 - 이름을 통해 역할과 목적을 할 수 있도록 간결하고 명료하게 작성한다
 
 
-## 3.1 함수: 카멜 표기법 ([CamelCase](http://en.wikipedia.org/wiki/CamelCase))
+## 3.1 함수: 카멜 표기법 ([camelCase](http://en.wikipedia.org/wiki/CamelCase))
 - 동사를 사용하여 작성한다
 - 카멜 표기법을 준수한다. 복합어 이름은 첫 번째 단어를 소문자로 작성하고, 두 번째 이상의 단어 첫 글자를 대문자로 작성하여 단어를 구분한다.
 - Getter, Setter 메소드는 반드시 'get + 멤버변수 이름', 'set + 멤버변수 이름' 형식으로 작성한다. 
