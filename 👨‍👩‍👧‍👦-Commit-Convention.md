@@ -14,7 +14,7 @@
 ```
 - `type`    : 어떤 의도로 커밋했는지 명시한다.
 - `subject` : 최대 50글자를 넘어가지 않게 하고 마침표는 생략한다. 영문 표기시 동사를 가장 앞에 두고 첫 글자는 대문자로 표기한다.
-- `body`    : 긴 설명이 필요할 때 작성한다. **어떻게 했는지가 아닌, 무엇을 왜 했는지** 작성한다.
+- `body`    : 긴 설명이 필요할 때 작성한다. **무엇(1)을, 어떻게(2), 왜(3) 했는지** 작성한다.
 - `footer`  : issue tracker ID를 명시하고 싶은 경우 작성한다. (권장)
 
 # 2. `type`
@@ -124,7 +124,7 @@ BREAKING CHANGE: dropping Node 6 which hits end of life in April
 
 1. 본문은 한 줄 당 72자 내로 작성한다.
 2. 본문 내용은 양에 구애받지 않고 최대한 상세히 작성한다.
-3. 본문 내용은 어떻게 변경했는지 보다 무엇을 변경했는지 또는 왜 변경했는지를 설명한다.
+3. 본문 내용은 무엇을, 어떻게 변경했는지 그리고 왜 변경했는지를 설명한다.
 
 # 6. 꼬리말 작성 방법
 
@@ -136,25 +136,26 @@ BREAKING CHANGE: dropping Node 6 which hits end of life in April
 4. 이슈 트래커 유형은 다음 중 하나를 사용한다.
     - Fixes: 이슈 수정중 (아직 해결되지 않은 경우)
     - Resolves: 이슈를 해결했을 때 사용
-    - Ref: 참고할 이슈가 있을 때 사용
+    - See also: 참고할 이슈가 있을 때 사용
     - Related to: 해당 커밋에 관련된 이슈번호 (아직 해결되지 않은 경우)
-      - Fixes: #45 Related to: #34, #23
+    - ex) Fixes: #45 Related to: #34, #23
 # 7. 작성 예시
 1. 
 ```bash
-Design: Update dashboard UI
+🌈 [Design]: 회사소개 페이지 반응형 추가
 
-Enhanced dashboard interface with better visuals and responsive design
+회사소개 페이지내 반응형 미적용으로 떨어지는 UX를 개선하고자, 
+브레이크포인트에 따라 width, height를 수정하여 반응형을 적용하였습니다.
 
-Resolves: #420
-Ref: #321
+See also: #321
 Related to: #215, #270
 ```
 2. 
 ```bash
-HOTFIX!: Add login function
+🚨 [HOTFIX!]: 고객문의 페이지 게시판 기능 추가
 
-Implemented login function using OAuth2
+추가된 요구사항에 따라, 고객문의 페이지에 게시판 기능을 추가하였습니다.
+파이어베이스 내에 customer-inquiry라는 DB Collection을 추가하고 CRUD 기능을 구현하였습니다.
 
 Resolves: #232
 Related to: #129, #74
@@ -285,14 +286,14 @@ Related to: #129, #74
 #   제목과 본문을 한 줄 띄워 분리하기  
 # ------------------ 
 ### 본문 - (영문 기준) 1줄 72자 이내
-#   어떻게 변경했는지 보다 (1)무엇을 변경했는지 또는 (2)왜 변경했는지를 설명
+#   (1)무엇을, (2)어떻게, (2)왜 변경했는지를 설명
 #   본문에 여러줄의 메시지를 작성할 땐 "-"로 구분  
 # ------------------ 
 ### 꼬리말
 #   Optional. But, 가급적이면 적어줄 것
 #   Fixes        : 이슈 수정중 (아직 해결되지 않은 경우)  
 #   Resolves     : 이슈 해결했을 때 사용  
-#   Ref          : 참고할 이슈가 있을 때 사용  
+#   See also     : 참고할 이슈가 있을 때 사용  
 #   Related to   : 해당 커밋에 관련된 이슈번호 (아직 해결되지 않은 경우)  
 ```
 
