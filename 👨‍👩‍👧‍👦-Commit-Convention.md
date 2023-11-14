@@ -296,7 +296,7 @@ Related to: #129, #74
 # 🚀 [Deploy]     : 배포 관련
 # --------------------
 #   [ 기타 타입 ]
-# ⚠️ [BREAKING CHANGE] : 커다란 API 변경 (ex: API의 arguments, return 값의 변경, DB 테이블 변경 / 본문에 표시)
+# [BREAKING CHANGE] : 커다란 API 변경 (ex: API의 arguments, return 값의 변경, DB 테이블 변경 / 본문에 표시)
 # ------------------  
 ### 제목 - (영문기준) 50자 이내
 # 해당 깃모지 [커밋 타입]: [작업 내용]
