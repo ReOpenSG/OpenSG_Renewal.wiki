@@ -120,7 +120,7 @@ BREAKING CHANGE: dropping Node 6 which hits end of life in April
 
 # 5. 본문 작성 방법
 
-**본문은 아래의 규칙을 지키자!!!**
+**본문은 아래의 규칙을 지킬 것을 권장한다.**
 
 1. 본문은 한 줄 당 72자 내로 작성한다.
 2. 본문 내용은 양에 구애받지 않고 최대한 상세히 작성한다.
@@ -128,7 +128,7 @@ BREAKING CHANGE: dropping Node 6 which hits end of life in April
 
 # 6. 꼬리말 작성 방법
 
-**꼬리말은 아래의 규칙을 지키자!!!**
+**꼬리말은 아래의 규칙을 지킬 것을 권장한다.**
 
 1. 꼬리말은 optional이고 이슈 트래커 ID를 작성한다.
 2. 꼬리말은 "유형: #이슈 번호" 형식으로 사용한다.
