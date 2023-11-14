@@ -91,15 +91,15 @@ Security: 보안 관련 코드 추가 및 수정
 Merge: 팀원들과 동기화 / 충돌 코드 병합
 Deploy: 배포 관련
 BREAKING CHANGE: 커다란 API 변경의 경우(ex: API의 arguments, return 값의 변경, DB 테이블 변경)
+```
 
+```bash
 Docs의 경우 README.md 수정 등에 해당하고, Test는 test 폴더 내부의 변경이 일어난 경우에만 해당한다.
 Chore의 경우 package.json의 변경이나 dotenv의 요소 변경 등, 모듈의 변경에 해당된다. 
 
 BREAKING CHANGE의 경우 BREAKING CHANGE을 포함한 태그는 !로 구분하며, BREAKING CHANGE의 내용은 본문에 적도록 하며, 
 다음과 같은 예시로 적는다.
-```
 
-```bash
 Chore!: drop Node 6 from testing matrix
 
 BREAKING CHANGE: dropping Node 6 which hits end of life in April
