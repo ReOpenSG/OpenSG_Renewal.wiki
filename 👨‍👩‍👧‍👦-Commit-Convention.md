@@ -19,31 +19,32 @@
 
 # 2. `type`
 
-- 타입은 깃모지와 태그로 구성되며, 태그는 영어로 쓰고 첫 글자는 대문자로 작성한다.
-**`해당 깃모지 [태그]: 제목`** 의 형태이며 제목 앞에만 띄어쓰기가 있다.
+- 타입은 태그와 제목으로 구성되며, 태그는 영어로 쓰고 첫 글자는 대문자로 작성한다.
+`태그: 제목` 의 형태이며 제목 앞에만 띄어쓰기가 있다.
 
 
-| 타입 | 설명 |
+| 키워드 | 설명 |
 |---|---|
-| 🎉 [Init] | 초기 생성 |
-| ✨ [Feat] | 새로운 기능 |
-| 🐛 [Fix] | 버그 수정 |
-| 🌈 [Design] | CSS 등 사용자 UI 디자인 변경 |
-| 🚨 [HOTFIX!] | 급한 버그 수정(주로 출시버전, D-0 라벨표기) |
-| ♻️ [Refactor] | 코드 리팩토링 |
-| 💬 [Comment] | 필요한 주석 추가 및 변경 |
-| 🏛️ [Style] | 코드 형식, 세미콜론 추가(비즈니스 로직X) |
-| 📝 [Docs] | 문서 추가, 수정, 삭제(주로 README) |
-| 📱 [Test] | 테스트 코드 추가, 수정, 삭제(비즈니스 로직X) |
-| ⚙️ [Chore] | 기타 (빌드 스크립트 수정, 패키지 매니저 변경, assets 변경 등) |
-| 📂 [Rename] | 파일 혹은 폴더명 수정 또는 이동 작업 |
-| ➕ [Add] | 파일을 추가하는 작업만 수행한 경우 |
-| ➖ [Remove] | 파일을 삭제하는 작업만 수행한 경우 |
-| 🗑️ [Deprecated] | 더 이상 사용되지 않는 코드나 기능을 제거 |
-| 🛡️ [Security] | 보안 관련 코드 추가 및 수정 |
-| 🤝 [Merge] | 팀원들과 동기화 / 충돌 코드 병합 |
-| 🚀 [Deploy] | 배포 관련 |
+| Init | 초기 생성 |
+| Feat | 새로운 기능 |
+| Fix | 버그 수정 |
+| Design | CSS 등 사용자 UI 디자인 변경 |
+| HOTFIX! | 급한 버그 수정(주로 출시버전, D-0 라벨표기) |
+| Refactor | 코드 리팩토링 |
+| Comment | 필요한 주석 추가 및 변경 |
+| Style | 코드 형식, 세미콜론 추가(비즈니스 로직X) |
+| Docs | 문서 추가, 수정, 삭제(주로 README) |
+| Test | 테스트 코드 추가, 수정, 삭제(비즈니스 로직X) |
+| Chore | 기타 (빌드 스크립트 수정, 패키지 매니저 변경, assets 변경 등) |
+| Rename | 파일 혹은 폴더명 수정 또는 이동 작업 |
+| Add | 파일을 추가하는 작업만 수행한 경우 |
+| Remove | 파일을 삭제하는 작업만 수행한 경우 |
+| Deprecated | 더 이상 사용되지 않는 코드나 기능을 제거 |
+| Security | 보안 관련 코드 추가 및 수정 |
+| Merge | 팀원들과 동기화 / 충돌 코드 병합 |
+| Deploy | 배포 관련 |
 | BREAKING CHANGE | 커다란 API 변경 (ex: API의 arguments, return 값의 변경, DB 테이블 변경 / 본문에 표시) |
+
 
 
 # 3. 태그 작성 방법
@@ -91,9 +92,7 @@ Security: 보안 관련 코드 추가 및 수정
 Merge: 팀원들과 동기화 / 충돌 코드 병합
 Deploy: 배포 관련
 BREAKING CHANGE: 커다란 API 변경의 경우(ex: API의 arguments, return 값의 변경, DB 테이블 변경)
-```
 
-```bash
 Docs의 경우 README.md 수정 등에 해당하고, Test는 test 폴더 내부의 변경이 일어난 경우에만 해당한다.
 Chore의 경우 package.json의 변경이나 dotenv의 요소 변경 등, 모듈의 변경에 해당된다. 
 
@@ -110,13 +109,13 @@ BREAKING CHANGE: dropping Node 6 which hits end of life in April
 
 **제목은 아래의 규칙을 지켜야 한다.**
 
-1. 제목의 처음(type)은 동사 원형으로 시작한다.
+1. 제목의 처음은 동사 원형으로 시작한다.
 2. 총 글자 수는 50자 이내로 작성한다.
 3. 마지막에 특수문자는 삽입하지 않는다. 
     - 마침표(.), 느낌표(!), 물음표(?)
 4. 제목은 개조식 구문으로 작성한다.
     - 세렝게티에는 다수의 멋쟁이 사자가 서식하고 있습니다. // => [🦁] 세렝게티: 다수의 멋쟁이 사자 서식
-5. 첫 글자(type)는 대문자로 작성한다.
+5. 첫 글자는 대문자로 작성한다.
 6. "Fix", "Add", "Change"의 명령어로 시작한다.
 
 # 5. 본문 작성 방법
@@ -143,18 +142,19 @@ BREAKING CHANGE: dropping Node 6 which hits end of life in April
 # 7. 작성 예시
 1. 
 ```bash
-Design: 회사소개 페이지 UI 개선
+Design: Update dashboard UI
 
-반응형 옵션 추가(브레이크 포인트 별 width,height 조정)
+Enhanced dashboard interface with better visuals and responsive design
 
+Resolves: #420
 Ref: #321
 Related to: #215, #270
 ```
 2. 
 ```bash
-HOTFIX!: 고객문의 페이지 내 게시판 기능 추가
+HOTFIX!: Add login function
 
-요구사항에 따라 고객문의 페이지 내 게시판 기능을 추가하였습니다.
+Implemented login function using OAuth2
 
 Resolves: #232
 Related to: #129, #74
@@ -297,6 +297,8 @@ Related to: #129, #74
 ```
 
 ![스크린샷 2023-07-28 01 14 37](https://github.com/ryudg/js-LionPlace/assets/103430498/3fa99208-ee78-4d79-a5e4-965804cd40cb)
+
+
 
 
 
