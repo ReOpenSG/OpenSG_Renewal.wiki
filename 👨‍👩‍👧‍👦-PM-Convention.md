@@ -14,16 +14,14 @@
 ## Procedure
 
 ### 1. New Issue
-
-<img width="900" alt="Screenshot 2023-11-14 at 2 19 26 PM" src="https://github.com/ReOpenSG/OpenSG_Renewal/assets/101504272/ff1979ff-0f74-4a92-a4e2-7a48a2b8c2fe">
+<img width="900" alt="Screenshot 2023-11-14 at 2 19 26 PM" src="https://github.com/ReOpenSG/OpenSG_Renewal/assets/101504272/d91429e2-8b19-4b94-830f-7d309a0b37b7">
 
 ### 1-1. Get started
-
-<img width="900" alt="Screenshot 2023-11-14 at 2 20 31 PM" src="https://github.com/ReOpenSG/OpenSG_Renewal/assets/101504272/a8e5690c-6267-48ac-94f7-4ab3a6c3217b">
+<img width="900" alt="Screenshot 2023-11-14 at 2 20 31 PM" src="https://github.com/ReOpenSG/OpenSG_Renewal/assets/101504272/76b544f2-c7fc-4af2-b13b-8491c297cc8e">
 
 ### 1-2. 제목 과 내용 적기
 
-**제목의 말머리는 `[EUID App UI - 내 파트명]`로 통일합니다.**
+**제목의 말머리는 `[메인 컴포넌트] - 작업명`으로 통일합니다.** (ex: [Home] - 캐러셀 컴포넌트 작성 / [Support] - 공지사항 컴포넌트 작성)
 
 <img width="900" alt="스크린샷 2023-07-29 오후 7 08 41" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/00611e80-d2cf-474b-bc44-528228c95f28">
 
