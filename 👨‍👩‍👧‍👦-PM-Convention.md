@@ -15,12 +15,11 @@
 
 ### 1. New Issue
 
-
-<img width="900" alt="스크린샷 2023-07-29 오후 7 08 05" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/035f7b51-d8d2-412f-9c49-fa600de3a436">
+<img width="900" alt="Screenshot 2023-11-14 at 2 19 26 PM" src="https://github.com/ReOpenSG/OpenSG_Renewal/assets/101504272/ff1979ff-0f74-4a92-a4e2-7a48a2b8c2fe">
 
 ### 1-1. Get started
 
-<img width="900" alt="스크린샷 2023-07-29 오후 7 08 25" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/043c671a-627b-4e66-a6b3-0666b68536c9">
+<img width="900" alt="Screenshot 2023-11-14 at 2 20 31 PM" src="https://github.com/ReOpenSG/OpenSG_Renewal/assets/101504272/a8e5690c-6267-48ac-94f7-4ab3a6c3217b">
 
 ### 1-2. 제목 과 내용 적기
 
