@@ -20,14 +20,13 @@
 <img width="900" alt="Screenshot 2023-11-14 at 2 20 31 PM" src="https://github.com/ReOpenSG/OpenSG_Renewal/assets/101504272/76b544f2-c7fc-4af2-b13b-8491c297cc8e">
 
 ### 1-2. 제목 과 내용 적기
+<p style="color:red">기능요청 / 버그보고 유형을 확인하고 적어주세요.</p>
+**제목의 말머리는 `[Issue 유형] - 작업한 단위`으로 통일합니다.** (ex: [Feat] - 캐러셀 컴포넌트 생성 / [Bug] - Solution 페이지 데이터 렌더링 오류)
 
-**제목의 말머리는 `[메인 컴포넌트] - 작업명`으로 통일합니다.** (ex: [Home] - 캐러셀 컴포넌트 작성 / [Support] - 공지사항 컴포넌트 작성)
-
-<img width="900" alt="스크린샷 2023-07-29 오후 7 08 41" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/00611e80-d2cf-474b-bc44-528228c95f28">
+<img width="900" alt="Screenshot 2023-11-23 at 5 07 00 PM" src="https://github.com/ReOpenSG/OpenSG_Renewal/assets/101504272/4af81e76-03f3-4782-86c9-3c513b1a6425">
 
 ### 2. 마일스톤
-
-<img width="1440" alt="스크린샷 2023-07-29 오후 7 20 06" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/1dfb0ca7-29e1-48ac-a4d3-a6070e0a35f4">
+<img width="900" alt="스크린샷 2023-07-29 오후 7 20 06" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/1dfb0ca7-29e1-48ac-a4d3-a6070e0a35f4">
 
 ### 2-1. 4가지 마일스톤 섹션
 
