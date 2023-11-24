@@ -26,7 +26,8 @@
 <img width="900" alt="Screenshot 2023-11-23 at 5 07 00 PM" src="https://github.com/ReOpenSG/OpenSG_Renewal/assets/101504272/4af81e76-03f3-4782-86c9-3c513b1a6425">
 
 ### 2. 마일스톤
-<img width="900" alt="스크린샷 2023-07-29 오후 7 20 06" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/1dfb0ca7-29e1-48ac-a4d3-a6070e0a35f4">
+
+<img width="1261" alt="Screenshot 2023-11-23 at 5 10 00 PM" src="https://github.com/ReOpenSG/OpenSG_Renewal/assets/101504272/1e4fc566-5ec0-48f7-88c0-f48311f02e9d">
 
 ### 2-1. 4가지 마일스톤 섹션
 
