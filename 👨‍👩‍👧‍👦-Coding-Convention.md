@@ -24,16 +24,16 @@
 2. VSCode 익스텐션 [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint), [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)를 설치한다.
 4. ESLint와 Prettier 라이브러리를 프로젝트에 설치한다. 프로젝트의 루트 디렉토리에서 다음 명령어를 실행한다.
 ```bash
-> npm install -D eslint prettier
+npm install -D eslint prettier
 ```
 5. [Airbnb config](https://github.com/airbnb/javascript/tree/master/packages/eslint-config-airbnb)를 설치한다.
 npm 5+를 사용한다면 다음 명령어를 통해 모든 패키지를 설치할 수 있다. 
 ```bash
-> npx install-peerdeps --dev eslint-config-airbnb
+npx install-peerdeps --dev eslint-config-airbnb
 ```
 6. [eslint-config-prettier](https://github.com/prettier/eslint-config-prettier)와 [eslint-plugin-prettier](https://github.com/prettier/eslint-plugin-prettier)를 설치한다.
 ```bash
-> npm install -D eslint-config-prettier eslint-plugin-prettier
+npm install -D eslint-config-prettier eslint-plugin-prettier
 ```
 7. 프로젝트의 루트 디렉토리에 `.eslintrc.json` 파일을 생성하고 다음 내용을 작성한다.
 ```js
