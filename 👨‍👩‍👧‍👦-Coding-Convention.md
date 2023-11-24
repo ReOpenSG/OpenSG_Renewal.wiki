@@ -127,7 +127,7 @@ isChecked();
 getElement();
 ```
 
-## 3.2 변수: 카멜 표기법 ([CamelCase](http://en.wikipedia.org/wiki/CamelCase))
+## 3.2 변수: 카멜 표기법 ([camelCase](http://en.wikipedia.org/wiki/CamelCase))
 - 변수명은 길어도 좋으니 한 눈에 알아볼 수 있도록 최대한 명시적으로 작성한다
 - 변수 이름은 명사를 사용하여 작성한다
 - 카멜 표기법을 준수한다. 복합어 이름은 첫 번째 단어를 소문자로 작성하고, 두 번째 이상의 단어 첫 글자를 대문자로 작성하여 단어를 구분한다.
